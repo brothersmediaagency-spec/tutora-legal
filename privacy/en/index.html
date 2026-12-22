@@ -22,7 +22,7 @@
 
 <main><div class="wrap">
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: 16 December 2026 · Translation: the Italian version prevails.</p>
+<p class="updated">Last updated: 22 December 2026 · Translation: the Italian version prevails.</p>
 
 <p class="lead">This page explains what data the Tutora app processes, why, for how long and with which services. It applies to the app on iPhone (App Store) and on Android (Google Play), for users in the European Union (for example in Italy, Germany, Austria, France, Belgium and Spain), in Switzerland and in San Marino.</p>
 
@@ -94,6 +94,10 @@
 <h3>Subscription</h3>
 <p>If you buy Premium, the payment is handled by Apple (on iPhone) or Google Play (on Android). From RevenueCat, the service that verifies purchases, we receive only the subscription type, whether it is active and the expiry date, linked to your account code. We never see your payment details, your Apple ID or your Google account.</p>
 
+<h3>24 hour free trial (Android only)</h3>
+<p>On Android, at the end of the first setup, you can try Tutora for free for 24 hours, with no card and no payment. The trial is given only once per account and only once per phone. For this, when the app checks whether you can have the trial and when you start it, it sends our server the Android identifier of the phone (Android ID): a code that Android gives to our app on that phone. <strong>It is not the advertising identifier.</strong> The server does not store the code: it stores only an encrypted fingerprint of it (HMAC, with a secret key that stays on the server), with the start and end date of the trial. The fingerprint cannot be traced back to the phone's code or to you.</p>
+<p>We use the fingerprint only to avoid giving the trial a second time on the same phone, also after a reinstall or with a new account. We do not use it for advertising or statistics, we do not link it to other apps and we do not give it to anyone. For this reason the phone's fingerprint <strong>stays also after the account is deleted</strong>, with no link to the deleted account, and we keep it for 24 months from the start of the trial. The trial dates linked to your account are deleted with the account. During the trial your account has Premium for 24 hours, except the recalls.</p>
+
 <h3>Technical data</h3>
 <p>Like any online service, the servers log the IP address, the date and time of requests and the type of app. We use them only for security, to block abuse and to fix errors, and we delete them within 30 days.</p>
 <p><strong>App updates.</strong> The app downloads its updates from our server ota.tutorapet.com, which runs on Cloudflare's network (Cloudflare Workers and Cloudflare R2). At each check the server receives the IP address, the system (iOS or Android), the installed app version and the code of the update in use, never your account code. If an update fails to start, the app also sends a short technical error message, which we use only to fix the problem.</p>
@@ -116,6 +120,7 @@
 <tr><td>Session recordings (PostHog), with text, photos and camera covered</td><td>Understanding where the app is hard to use, fixing errors</td><td>Consent (a), given with the iOS tracking request</td><td>30 days, then deleted</td></tr>
 <tr><td>Only with “Allow”: events for Meta (install and opens; from RevenueCat: trial, purchase, renewals), Meta's anonymous code, IDFA only on iPhone. Without consent the app sends nothing to Meta (on iPhone only Apple's anonymous measurement remains, section 2)</td><td>Measuring our ads on Facebook and Instagram</td><td>Consent (a), given with the iOS tracking request or, on Android, on the “Offerte su misura” screen</td><td>According to the retention periods in Meta's privacy policy</td></tr>
 <tr><td>Subscription status</td><td>Premium</td><td>Performance of a contract (b)</td><td>Until you delete the account</td></tr>
+<tr><td>Encrypted fingerprint of the Android identifier (Android only, only if you check or start the 24 hour free trial) and trial dates</td><td>Giving the free trial only once per phone</td><td>Legitimate interest (f) in preventing abuse of the free trial</td><td>24 months from the start of the trial, also after the account is deleted (with no link to the account). Trial dates linked to the account: until you delete the account</td></tr>
 <tr><td>IP and technical request data, including to the update server</td><td>Security, abuse, errors</td><td>Legitimate interest (f)</td><td>30 days</td></tr>
 </tbody>
 </table></div>
@@ -195,6 +200,7 @@
   <li><strong>By email:</strong> write to <a href="mailto:support.tutora@gmail.com">support.tutora@gmail.com</a>. To find your account we will ask you for some information about your use of the app, for example the date of the purchase or of the last scan.</li>
 </ul>
 <p>The ingredients and values read from your photos remain in the database, with no link to you, because they are now part of the product information.</p>
+<p>If you started the 24 hour free trial on Android, the encrypted fingerprint of the phone also remains (section 2), with no link to you, only to avoid giving the trial again on the same phone. It is deleted 24 months after the start of the trial.</p>
 <p>Deleting the account does not cancel the subscription: you cancel it in your Apple ID settings or in Google Play &gt; Payments &amp; subscriptions (see the <a href="../../termini/en/">Terms of Use</a>).</p>
 <p>If you only delete the app without using "Elimina account e dati", the anonymous account stays on the server without you being able to use it and is deleted after 24 months without activity.</p>
 

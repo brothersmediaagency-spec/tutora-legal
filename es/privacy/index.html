@@ -22,7 +22,7 @@
 
 <main><div class="wrap">
 <h1>Política de privacidad</h1>
-<p class="updated">Última actualización: 16 de diciembre de 2026</p>
+<p class="updated">Última actualización: 22 de diciembre de 2026</p>
 
 <p class="lead">Esta página explica qué datos trata la app Tutora, por qué, durante cuánto tiempo y con qué servicios. Se aplica a la app en iPhone (App Store) y en Android (Google Play), para los usuarios de la Unión Europea (por ejemplo, en Italia, Alemania, Austria, Francia, Bélgica y España), Suiza y San Marino.</p>
 
@@ -94,6 +94,10 @@
 <h3>Suscripción</h3>
 <p>Si compras Premium, el pago lo gestiona Apple (en iPhone) o Google Play (en Android). Nosotros recibimos de RevenueCat, el servicio que verifica las compras, solo el tipo de suscripción, si está activa y la fecha de vencimiento, vinculados al código de tu cuenta. Nunca vemos tus datos de pago ni tu Apple ID o tu cuenta de Google.</p>
 
+<h3>Prueba gratuita de 24 horas (solo Android)</h3>
+<p>En Android, al final de la configuración inicial, puedes probar Tutora gratis durante 24 horas, sin tarjeta y sin pago. La prueba se da una sola vez por cuenta y una sola vez por teléfono. Por eso, cuando la app comprueba si puedes tener la prueba y cuando la inicias, envía a nuestro servidor el identificador Android del teléfono (Android ID): un código que Android asigna a nuestra app en ese teléfono. <strong>No es el identificador publicitario.</strong> El servidor no guarda el código: guarda solo una huella cifrada de él (HMAC, con una clave secreta que se queda en el servidor), con la fecha de inicio y de fin de la prueba. A partir de la huella no se puede llegar al código del teléfono ni a ti.</p>
+<p>Usamos la huella solo para no dar la prueba una segunda vez en el mismo teléfono, también después de reinstalar la app o con una cuenta nueva. No la usamos para publicidad ni estadísticas, no la vinculamos a otras apps y no se la damos a nadie. Por eso la huella del teléfono <strong>se queda también después de borrar la cuenta</strong>, sin ningún vínculo con la cuenta borrada, y la conservamos 24 meses desde el inicio de la prueba. Las fechas de la prueba vinculadas a tu cuenta, en cambio, se borran con la cuenta. Durante la prueba tu cuenta tiene Premium durante 24 horas, salvo las alertas.</p>
+
 <h3>Datos técnicos</h3>
 <p>Como cualquier servicio online, los servidores registran la dirección IP, la fecha y la hora de las solicitudes y el tipo de app. Los usamos solo para la seguridad, para bloquear abusos y para corregir errores, y los borramos en un plazo de 30 días.</p>
 <p><strong>Actualizaciones de la app.</strong> La app descarga sus actualizaciones desde nuestro servidor ota.tutorapet.com, que funciona en la red de Cloudflare (Cloudflare Workers y Cloudflare R2). En cada comprobación el servidor recibe la dirección IP, el sistema (iOS o Android), la versión de la app instalada y el código de la actualización en uso, nunca el código de tu cuenta. Si una actualización no consigue iniciarse, la app envía también un breve mensaje de error técnico, que usamos solo para corregir el problema.</p>
@@ -118,6 +122,7 @@ y preferencias de las alertas
 <tr><td>Grabaciones de las sesiones (PostHog), con textos, fotos y cámara ocultos</td><td>Entender dónde la app es difícil de usar, corregir los errores</td><td>Consentimiento (letra a), dado con la solicitud de iOS sobre el rastreo</td><td>30 días, después se borran</td></tr>
 <tr><td>Solo con «Permitir»: eventos para Meta (instalación y aperturas; de RevenueCat: prueba, compra, renovaciones), código anónimo de Meta, IDFA solo en iPhone. Sin consentimiento la app no envía nada a Meta (en iPhone queda solo la medición anónima de Apple, sección 2)</td><td>Medir nuestros anuncios en Facebook e Instagram</td><td>Consentimiento (letra a), dado con la solicitud de iOS sobre el rastreo o, en Android, en la pantalla «Ofertas a medida»</td><td>Según los plazos de conservación indicados en la política de privacidad de Meta</td></tr>
 <tr><td>Estado de la suscripción</td><td>Premium</td><td>Ejecución del contrato (letra b)</td><td>Hasta que borres la cuenta</td></tr>
+<tr><td>Huella cifrada del identificador Android (solo Android, solo si compruebas o inicias la prueba gratuita de 24 horas) y fechas de la prueba</td><td>Dar la prueba gratuita una sola vez por teléfono</td><td>Interés legítimo (letra f) en evitar abusos de la prueba gratuita</td><td>24 meses desde el inicio de la prueba, también después de borrar la cuenta (sin vínculo con la cuenta). Fechas de la prueba vinculadas a la cuenta: hasta que borres la cuenta</td></tr>
 <tr><td>IP y datos técnicos de las solicitudes, también al servidor de actualizaciones</td><td>Seguridad, abusos, errores</td><td>Interés legítimo (letra f)</td><td>30 días</td></tr>
 </tbody>
 </table></div>
@@ -197,6 +202,7 @@ y preferencias de las alertas
   <li><strong>Por email:</strong> escribe a <a href="mailto:support.tutora@gmail.com">support.tutora@gmail.com</a>. Para encontrar tu cuenta te pediremos alguna información sobre tu uso de la app, por ejemplo la fecha de la compra o del último escaneo.</li>
 </ul>
 <p>Se quedan en la base de datos, sin ningún vínculo contigo, los ingredientes y los valores leídos en tus fotos, porque ya forman parte de la información sobre el producto.</p>
+<p>Si iniciaste la prueba gratuita de 24 horas en Android, se queda también la huella cifrada del teléfono (sección 2), sin ningún vínculo contigo, solo para no volver a dar la prueba en el mismo teléfono. Se borra 24 meses después del inicio de la prueba.</p>
 <p>Borrar la cuenta no cancela la suscripción: la cancelas en los ajustes de tu Apple ID o en Google Play &gt; Pagos y suscripciones (consulta los <a href="../terms/">Términos de uso</a>).</p>
 <p>Si borras solo la app sin usar "Eliminar cuenta y datos", la cuenta anónima se queda en el servidor sin que puedas volver a usarla y se borra después de 24 meses sin actividad.</p>
 

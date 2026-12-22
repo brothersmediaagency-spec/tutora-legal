@@ -22,7 +22,7 @@
 
 <main><div class="wrap">
 <h1>Datenschutzerklärung</h1>
-<p class="updated">Letzte Aktualisierung: 16. Dezember 2026</p>
+<p class="updated">Letzte Aktualisierung: 22. Dezember 2026</p>
 
 <p class="lead">Diese Seite erklärt, welche Daten die App Tutora verarbeitet, warum, wie lange und mit welchen Diensten. Sie gilt für die App auf dem iPhone (App Store) und auf Android (Google Play), für Nutzer in der Europäischen Union (zum Beispiel in Italien, Deutschland, Österreich, Frankreich, Belgien und Spanien), in der Schweiz und in San Marino.</p>
 
@@ -94,6 +94,10 @@
 <h3>Abo</h3>
 <p>Wenn du Premium kaufst, wickelt Apple (auf dem iPhone) oder Google Play (auf Android) die Zahlung ab. Wir erhalten von RevenueCat, dem Dienst, der die Käufe prüft, nur die Art des Abos, ob es aktiv ist und das Ablaufdatum, verknüpft mit dem Code deines Kontos. Wir sehen nie deine Zahlungsdaten, deine Apple-ID oder dein Google-Konto.</p>
 
+<h3>Kostenloser Test für 24 Stunden (nur Android)</h3>
+<p>Auf Android kannst du am Ende der ersten Einrichtung Tutora 24 Stunden lang kostenlos testen, ohne Karte und ohne Zahlung. Den Test gibt es nur einmal pro Konto und nur einmal pro Telefon. Dafür sendet die App, wenn sie prüft, ob du den Test bekommen kannst, und wenn du ihn startest, die Android-Kennung des Telefons (Android ID) an unseren Server: einen Code, den Android unserer App auf diesem Telefon zuweist. <strong>Sie ist nicht die Werbe-ID.</strong> Der Server speichert den Code nicht: Er speichert nur einen verschlüsselten Fingerabdruck davon (HMAC, mit einem geheimen Schlüssel, der auf dem Server bleibt), mit Beginn und Ende des Tests. Aus dem Fingerabdruck lässt sich weder der Code des Telefons noch deine Person ermitteln.</p>
+<p>Wir nutzen den Fingerabdruck nur, um den Test auf demselben Telefon kein zweites Mal zu geben, auch nach einer Neuinstallation oder mit einem neuen Konto. Wir nutzen ihn nicht für Werbung oder Statistiken, verbinden ihn nicht mit anderen Apps und geben ihn niemandem. Deshalb <strong>bleibt der Fingerabdruck des Telefons auch nach dem Löschen des Kontos</strong>, ohne jede Verbindung zum gelöschten Konto, und wir speichern ihn 24 Monate ab Beginn des Tests. Die mit deinem Konto verbundenen Daten des Tests werden dagegen mit dem Konto gelöscht. Während des Tests hat dein Konto 24 Stunden lang Premium, außer den Rückrufen.</p>
+
 <h3>Technische Daten</h3>
 <p>Wie bei jedem Onlinedienst protokollieren die Server die IP-Adresse, Datum und Uhrzeit der Anfragen und die Art der App. Wir nutzen sie nur für die Sicherheit, um Missbrauch zu verhindern und um Fehler zu beheben, und wir löschen sie innerhalb von 30 Tagen.</p>
 <p><strong>Updates der App.</strong> Die App lädt ihre Updates von unserem Server ota.tutorapet.com herunter, der im Netz von Cloudflare läuft (Cloudflare Workers und Cloudflare R2). Bei jeder Prüfung erhält der Server die IP-Adresse, das System (iOS oder Android), die installierte App-Version und den Code des verwendeten Updates, nie den Code deines Kontos. Wenn ein Update nicht startet, sendet die App auch eine kurze technische Fehlermeldung, die wir nur nutzen, um das Problem zu beheben.</p>
@@ -118,6 +122,7 @@ und Einstellungen zu den Rückrufen
 <tr><td>Aufzeichnungen der Sitzungen (PostHog), mit verdeckten Texten, Fotos und Kamera</td><td>Verstehen, wo die App schwer zu bedienen ist, Fehler beheben</td><td>Einwilligung (lit. a), erteilt bei der Tracking-Abfrage von iOS</td><td>30 Tage, dann gelöscht</td></tr>
 <tr><td>Nur mit „Erlauben“: Ereignisse für Meta (Installation und Öffnen; von RevenueCat: Probezeitraum, Kauf, Verlängerungen), anonymer Code von Meta, IDFA nur auf dem iPhone. Ohne Einwilligung sendet die App nichts an Meta (auf dem iPhone bleibt nur die anonyme Messung von Apple, Abschnitt 2)</td><td>Unsere Werbung auf Facebook und Instagram messen</td><td>Einwilligung (lit. a), erteilt bei der Tracking-Abfrage von iOS oder, auf Android, im Bildschirm „Angebote passend für …“</td><td>Nach den Speicherfristen in der Datenschutzrichtlinie von Meta</td></tr>
 <tr><td>Status des Abos</td><td>Premium</td><td>Vertragserfüllung (lit. b)</td><td>Bis du das Konto löschst</td></tr>
+<tr><td>Verschlüsselter Fingerabdruck der Android-Kennung (nur Android, nur wenn du den kostenlosen 24-Stunden-Test prüfst oder startest) und Daten des Tests</td><td>Den kostenlosen Test nur einmal pro Telefon geben</td><td>Berechtigtes Interesse (lit. f), Missbrauch des kostenlosen Tests zu verhindern</td><td>24 Monate ab Beginn des Tests, auch nach dem Löschen des Kontos (ohne Verbindung zum Konto). Mit dem Konto verbundene Daten des Tests: bis du das Konto löschst</td></tr>
 <tr><td>IP und technische Daten der Anfragen, auch an den Update-Server</td><td>Sicherheit, Missbrauch, Fehler</td><td>Berechtigtes Interesse (lit. f)</td><td>30 Tage</td></tr>
 </tbody>
 </table></div>
@@ -197,6 +202,7 @@ und Einstellungen zu den Rückrufen
   <li><strong>Per E-Mail:</strong> Schreib an <a href="mailto:support.tutora@gmail.com">support.tutora@gmail.com</a>. Um dein Konto zu finden, fragen wir dich nach einigen Informationen zu deiner Nutzung der App, zum Beispiel dem Datum des Kaufs oder des letzten Scans.</li>
 </ul>
 <p>In der Datenbank bleiben, ohne jede Verbindung zu dir, die aus deinen Fotos gelesenen Zutaten und Werte, weil sie inzwischen zu den Informationen über das Produkt gehören.</p>
+<p>Wenn du auf Android den kostenlosen 24-Stunden-Test gestartet hast, bleibt auch der verschlüsselte Fingerabdruck des Telefons (Abschnitt 2), ohne jede Verbindung zu dir, nur damit der Test auf demselben Telefon nicht noch einmal gegeben wird. Er wird 24 Monate nach Beginn des Tests gelöscht.</p>
 <p>Das Löschen des Kontos kündigt das Abo nicht: Du kündigst es in den Einstellungen deiner Apple-ID oder unter Google Play &gt; Zahlungen &amp; Abos (siehe die <a href="../terms/">Nutzungsbedingungen</a>).</p>
 <p>Wenn du nur die App löschst, ohne „Konto und Daten löschen“ zu nutzen, bleibt das anonyme Konto auf dem Server, ohne dass du es noch nutzen kannst, und wird nach 24 Monaten ohne Aktivität gelöscht.</p>
 

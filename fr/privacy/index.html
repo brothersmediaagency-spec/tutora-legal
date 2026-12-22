@@ -22,7 +22,7 @@
 
 <main><div class="wrap">
 <h1>Politique de confidentialité</h1>
-<p class="updated">Dernière mise à jour&nbsp;: 16 décembre 2026</p>
+<p class="updated">Dernière mise à jour&nbsp;: 22 décembre 2026</p>
 
 <p class="lead">Cette page explique quelles données l'application Tutora traite, pourquoi, pendant combien de temps et avec quels services. Elle s'applique à l'application sur iPhone (App Store) et sur Android (Google Play), pour les utilisateurs de l'Union européenne (par exemple en Italie, en Allemagne, en Autriche, en France, en Belgique et en Espagne), de Suisse et de Saint-Marin.</p>
 
@@ -94,6 +94,10 @@
 <h3>Abonnement</h3>
 <p>Si tu achètes Premium, le paiement est géré par Apple (sur iPhone) ou par Google Play (sur Android). Nous recevons de RevenueCat, le service qui vérifie les achats, seulement le type d'abonnement, s'il est actif et sa date d'expiration, liés au code de ton compte. Nous ne voyons jamais tes données de paiement, ni ton identifiant Apple, ni ton compte Google.</p>
 
+<h3>Essai gratuit de 24 heures (Android uniquement)</h3>
+<p>Sur Android, à la fin de la configuration initiale, tu peux essayer Tutora gratuitement pendant 24 heures, sans carte et sans paiement. L'essai n'est donné qu'une seule fois par compte et une seule fois par téléphone. Pour cela, quand l'application vérifie si tu peux avoir l'essai et quand tu le lances, elle envoie à notre serveur l'identifiant Android du téléphone (Android ID)&nbsp;: un code qu'Android attribue à notre application sur ce téléphone. <strong>Ce n'est pas l'identifiant publicitaire.</strong> Le serveur n'enregistre pas le code&nbsp;: il enregistre seulement une empreinte chiffrée de celui-ci (HMAC, avec une clé secrète qui reste sur le serveur), avec la date de début et de fin de l'essai. L'empreinte ne permet de retrouver ni le code du téléphone ni ton identité.</p>
+<p>Nous utilisons l'empreinte uniquement pour ne pas donner l'essai une deuxième fois sur le même téléphone, même après une réinstallation ou avec un nouveau compte. Nous ne l'utilisons pas pour la publicité ni pour les statistiques, nous ne la relions pas à d'autres applications et nous ne la donnons à personne. C'est pourquoi l'empreinte du téléphone <strong>reste aussi après la suppression du compte</strong>, sans aucun lien avec le compte supprimé, et nous la conservons 24 mois à partir du début de l'essai. Les dates de l'essai liées à ton compte sont en revanche supprimées avec le compte. Pendant l'essai, ton compte a Premium pendant 24 heures, sauf les rappels.</p>
+
 <h3>Données techniques</h3>
 <p>Comme tout service en ligne, les serveurs enregistrent l'adresse IP, la date et l'heure des requêtes et le type d'application. Nous les utilisons seulement pour la sécurité, pour bloquer les abus et pour corriger les erreurs, et nous les supprimons dans un délai de 30&nbsp;jours.</p>
 <p><strong>Mises à jour de l'application.</strong> L'application télécharge ses mises à jour depuis notre serveur ota.tutorapet.com, qui fonctionne sur le réseau de Cloudflare (Cloudflare Workers et Cloudflare R2). À chaque vérification, le serveur reçoit l'adresse IP, le système (iOS ou Android), la version de l'application installée et le code de la mise à jour utilisée, jamais le code de ton compte. Si une mise à jour ne parvient pas à démarrer, l'application envoie aussi un court message d'erreur technique, que nous utilisons seulement pour corriger le problème.</p>
@@ -118,6 +122,7 @@ et préférences des rappels
 <tr><td>Enregistrements des sessions (PostHog), avec textes, photos et appareil photo masqués</td><td>Comprendre où l'application est difficile à utiliser, corriger les erreurs</td><td>Consentement (point a), donné avec la demande d'iOS sur le suivi</td><td>30&nbsp;jours, puis supprimés</td></tr>
 <tr><td>Seulement avec «&nbsp;Autoriser&nbsp;»&nbsp;: événements pour Meta (installation et ouvertures&nbsp;; de RevenueCat&nbsp;: essai, achat, renouvellements), code anonyme de Meta, IDFA seulement sur iPhone. Sans consentement, l'application n'envoie rien à Meta (sur iPhone, il reste seulement la mesure anonyme d'Apple, section&nbsp;2)</td><td>Mesurer nos publicités sur Facebook et Instagram</td><td>Consentement (point a), donné avec la demande d'iOS sur le suivi ou, sur Android, dans l'écran «&nbsp;Des offres sur mesure&nbsp;»</td><td>Selon les durées de conservation indiquées dans la politique de confidentialité de Meta</td></tr>
 <tr><td>État de l'abonnement</td><td>Premium</td><td>Exécution du contrat (point b)</td><td>Jusqu'à ce que tu supprimes le compte</td></tr>
+<tr><td>Empreinte chiffrée de l'identifiant Android (Android uniquement, seulement si tu vérifies ou lances l'essai gratuit de 24 heures) et dates de l'essai</td><td>Donner l'essai gratuit une seule fois par téléphone</td><td>Intérêt légitime (point f) à éviter les abus de l'essai gratuit</td><td>24 mois à partir du début de l'essai, même après la suppression du compte (sans lien avec le compte). Dates de l'essai liées au compte&nbsp;: jusqu'à ce que tu supprimes le compte</td></tr>
 <tr><td>IP et données techniques des requêtes, y compris au serveur des mises à jour</td><td>Sécurité, abus, erreurs</td><td>Intérêt légitime (point f)</td><td>30&nbsp;jours</td></tr>
 </tbody>
 </table></div>
@@ -197,6 +202,7 @@ et préférences des rappels
   <li><strong>Par e-mail&nbsp;:</strong> écris à <a href="mailto:support.tutora@gmail.com">support.tutora@gmail.com</a>. Pour trouver ton compte, nous te demanderons quelques informations sur ton utilisation de l'application, par exemple la date de l'achat ou du dernier scan.</li>
 </ul>
 <p>Les ingrédients et les valeurs lus sur tes photos restent dans la base de données, sans aucun lien avec toi, car ils font désormais partie des informations sur le produit.</p>
+<p>Si tu as lancé l'essai gratuit de 24 heures sur Android, l'empreinte chiffrée du téléphone reste aussi (section 2), sans aucun lien avec toi, uniquement pour ne pas redonner l'essai sur le même téléphone. Elle est supprimée 24 mois après le début de l'essai.</p>
 <p>La suppression du compte ne résilie pas l'abonnement&nbsp;: tu le résilies dans les réglages de ton identifiant Apple ou dans Google Play &gt; Paiements et abonnements (voir les <a href="../terms/">Conditions d'utilisation</a>).</p>
 <p>Si tu supprimes seulement l'application sans utiliser «&nbsp;Supprimer le compte et les données&nbsp;», le compte anonyme reste sur le serveur sans que tu puisses encore l'utiliser et il est supprimé après 24&nbsp;mois sans activité.</p>
 
